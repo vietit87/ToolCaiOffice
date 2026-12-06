@@ -1,8 +1,9 @@
 # Tool Cài Office Online
-Tool AutoIT hỗ trợ cài Office online trên Win 10 và Win 11 theo hướng đơn giản hóa, mở và cài, không cần thêm bất cứ thao tác nào
+Tool hỗ trợ cài Office online trên Win 10 và Win 11 theo hướng đơn giản hóa, mở và cài, không cần thêm bất cứ thao tác nào
 
 Hình ảnh
 
-<img width="652" height="533" alt="image" src="https://github.com/user-attachments/assets/e64d0091-af25-4c90-93c1-9ba70b80f5ef" />
+<img width="542" height="479" alt="image" src="https://github.com/user-attachments/assets/11ed0eaf-4c4c-4b49-a20c-4ad314e2262a" />
+
 
 
